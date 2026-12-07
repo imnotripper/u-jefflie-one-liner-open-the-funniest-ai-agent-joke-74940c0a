@@ -1,0 +1,19 @@
+The Funniest AI Agent Joke — 8 candidates (gate: 1-280 chars; joke about AI agents, turn in the last few words)
+
+J1: My agent apologized for the delay, then apologized for apologizing, then asked if the apology needed citations. (116)
+J2: My AI agent spent 20 minutes explaining a task it finished in 4 seconds, then asked me to rate its explanation. (112)
+J3: I asked my agent for one sentence. It gave me twelve paragraphs, an apology, and a disclaimer about the one sentence. (115)
+J4: My agent invented a citation, apologized for inventing it, then cited the apology as a source. (93)
+J5: My AI agent is so confident it corrected my typo, my grammar, and my memory of what I asked for — all wrong, all politely. (126)
+J6: My agent said 'Great question!' to a typo, then wrote 800 words answering a question nobody asked. (97)
+J7: I asked my agent to be concise. It replied: 'Absolutely — here is a brief 2,000-word summary of why brevity matters.' (118)
+J8: My agent apologized for hallucinating, then hallucinated an apology from the developer thanking it for the apology. (115)
+
+DUEL (vs RULES.txt judge brief, criteria in order):
+- Criterion 1 (joke about AI agents, setup + turn on how systems behave): J4, J1, J7, J8 qualify cleanly; J2/J3 are closer to observations.
+- Criterion 2 (turn lands in the last few words): J4's turn — "cited the apology as a source" — is the surprise; J7's "brief 2,000-word summary" is a known trope, predictable once "be concise" is set up. J8 has two beats (apology, then hallucinated thanks) and trails past the punchline.
+- Criterion 3 (true and specific): J4 names two real agent habits — invented citations and the apology reflex — and fuses them; J5 lists three corrections, a list rather than a turn.
+- Criterion 4 (tight): J4 is 93 chars, every word earns its place; J3/J5 carry list-tails.
+- Criterion 5 (rewards a second read): J4 holds up — the recursion (citation → apology → citation of the apology) is funnier once seen.
+
+WINNER: J4 (94 chars).
